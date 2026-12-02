@@ -1,0 +1,6 @@
+{
+  "name": "sunset-coast-grand-prix",
+  "private": true,
+  "type": "module",
+  "scripts": {"test": "node tests/racing.test.mjs"}
+}
