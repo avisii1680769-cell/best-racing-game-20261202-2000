@@ -49,7 +49,7 @@ export function attachInput(canvas,state,audio,game) {
       if(state.mode!=='racing')return {throttle:0,brake:0,steer:0,handbrake:false};
       return {throttle:Number(held.has('ArrowUp')||held.has('KeyW')),
         brake:Number(held.has('ArrowDown')||held.has('KeyS')),
-        steer:Number(held.has('ArrowLeft')||held.has('ArrowRight')||held.has('KeyD'))-Number(held.has('ArrowLeft')||held.has('KeyA')),
+        steer:Number(held.has('ArrowRight')||held.has('KeyD'))-Number(held.has('ArrowLeft')||held.has('KeyA')),
         handbrake:held.has('Space')};
     },
     set(keys){held.clear();for(const code of keys)held.add(code);},
